@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Consultation Personnalisée - Debora & Eyelashes</title>
+
+<style>
+
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;600&display=swap');
+
+  :root {
+
+    --pink-soft: #f6d1d1;
+
+    --pink-medium: #e89ca8;
+
+    --pink-dark: #b35a6c;
+
+    --black-elegant: #1c1c1c;
+
+    --white-clean: #faf9f7;
+
+    --gold-accent: #c5a880;
+
+  }
+
+  * {
+
+    box-sizing: border-box;
+
+  }
+
+  body {
+
+    margin: 0; 
+
+    font-family: 'Montserrat', sans-serif;
+
+    background-color: var(--white-clean);
+
+    color: var(--black-elegant);
+
+  }
+
+  header {
+
+    background: var(--white-clean);
+
+    border-bottom: 1px solid var(--pink-soft);
+
+    position: fixed;
+
+    width: 100%;
+
+    top: 0;
+
+    left: 0;
+
+    z-index: 10;
+
+  }
+
+  nav {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 15px 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+  }
+
+  nav .logo {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 28px;
+
+    font-weight: 600;
+
+    color: var(--pink-dark);
+
+    letter-spacing: 2px;
+
+    cursor: default;
+
+    user-select: none;
+
+  }
+
+  nav ul {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 30px;
+
+  }
+
+  nav ul li {
+
+    font-weight: 600;
+
+  }
+
+  nav ul li a {
+
+    text-decoration: none;
+
+    color: var(--black-elegant);
+
+    font-size: 16px;
+
+    transition: color 0.3s ease;
+
+    padding: 6px 0;
+
+    border-bottom: 2px solid transparent;
+
+  }
+
+  nav ul li a:hover,
+
+  nav ul li a:focus {
+
+    color: var(--pink-medium);
+
+    border-bottom: 2px solid var(--pink-medium);
+
+  }
+
+  main {
+
+    max-width: 700px;
+
+    margin: 120px auto 60px;
+
+    padding: 0 30px;
+
+  }
+
+  h1 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 42px;
+
+    color: var(--pink-dark);
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+  }
+
+  p.description {
+
+    font-size: 18px;
+
+    color: var(--pink-medium);
+
+    margin-bottom: 40px;
+
+    text-align: center;
+
+  }
+
+  form {
+
+    background-color: var(--pink-soft);
+
+    padding: 30px 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 6px 18px rgba(232, 170, 190, 0.4);
+
+  }
+
+  label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-weight: 600;
+
+    color: var(--pink-dark);
+
+    font-size: 16px;
+
+  }
+
+  input, textarea {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    margin-bottom: 25px;
+
+    border: 2px solid var(--pink-medium);
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    resize: vertical;
+
+    transition: border-color 0.3s ease;
+
+    font-family: 'Montserrat', sans-serif;
+
+  }
+
+  input:focus, textarea:focus {
+
+    border-color: var(--pink-dark);
+
+    outline: none;
+
+  }
+
+  small {
+
+    color: var(--pink-dark);
+
+    font-style: italic;
+
+    display: block;
+
+    margin-top: -20px;
+
+    margin-bottom: 25px;
+
+  }
+
+  button {
+
+    background-color: var(--pink-dark);
+
+    color: var(--white-clean);
+
+    border: none;
+
+    padding: 16px 40px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+    display: block;
+
+    margin: 0 auto;
+
+    box-shadow: 0 6px 15px rgba(179, 90, 108, 0.4);
+
+  }
+
+  button:hover {
+
+    background-color: var(--pink-medium);
+
+  }
+
+  .success-message, .error-message {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-weight: 700;
+
+    font-size: 16px;
+
+  }
+
+  .success-message {
+
+    color: green;
+
+  }
+
+  .error-message {
+
+    color: #c0392b;
+
+  }
+
+  /* Responsive */
+
+  @media (max-width: 600px) {
+
+    main {
+
+      margin: 100px 15px 50px;
+
+      max-width: 100%;
+
+    }
+
+  }
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <nav>
+
+    <div class="logo">Debora &amp; Eyelashes</div>
+
+    <ul>
+
+      <li><a href="index.html">Accueil</a></li>
+
+      <li><a href="consultation.html" aria-current="page">Consultation Personnalisée</a></li>
+
+      <li><a href="registration.html">Registration</a></li>
+
+      <li><a href="order.html">Order</a></li>
+
+      <li><a href="blog.html">Blog</a></li>
+
+    </ul>
+
+  </nav>
+
+</header>
+
+<main>
+
+  <h1>Consultation Personnalisée</h1>
+
+  <p class="description">Remplissez le formulaire ci-dessous pour prendre rendez-vous avec notre expert beauté.</p>
+
+  <form id="consultation-form">
+
+    <label for="name">Nom complet</label>
+
+    <input type="text" id="name" name="user_name" placeholder="Votre nom complet" required />
+
+    <label for="email">Adresse email</label>
+
+    <input type="email" id="email" name="user_email" placeholder="Votre email" required />
+
+    <label for="phone">Numéro de téléphone</label>
+
+    <input type="tel" id="phone" name="user_phone" placeholder="Votre numéro" />
+
+    <label for="preferred-date">Date préférée</label>
+
+    <input type="date" id="preferred-date" name="preferred_date" />
+
+    <label for="message">Message / détails</label>
+
+    <textarea id="message" name="message" rows="5" placeholder="Expliquez vos besoins"></textarea>
+
+    <small>Merci de mettre votre adresse email ou numéro de téléphone après chaque message</small>
+
+    <button type="submit">Envoyer la demande</button>
+
+  </form>
+
+  <div class="success-message" id="success-message" style="display:none;">
+
+    Merci ! Votre demande a été envoyée.
+
+  </div>
+
+  <div class="error-message" id="error-message" style="display:none;">
+
+    Oups... Une erreur est survenue. Merci de réessayer.
+
+  </div>
+
+</main>
+
+<!-- EmailJS SDK -->
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+<script>
+
+  (function(){
+
+    emailjs.init("oIWatpRKWQejc3lQS");
+
+  })();
+
+  const form = document.getElementById('consultation-form');
+
+  const successMsg = document.getElementById('success-message');
+
+  const errorMsg = document.getElementById('error-message');
+
+  form.addEventListener('submit', function(event) {
+
+    event.preventDefault();
+
+    emailjs.sendForm('service_ljz8ahr', 'template_accg6m9', this)
+
+      .then(() => {
+
+        successMsg.style.display = 'block';
+
+        errorMsg.style.display = 'none';
+
+        form.reset();
+
+      }, () => {
+
+        errorMsg.style.display = 'block';
+
+        successMsg.style.display = 'none';
+
+      });
+
+  });
+
+</script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
